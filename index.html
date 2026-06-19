@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RIDE SNOW | Премиальный прокат зимнего снаряжения</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Аренда премиальных сноубордов, горных лыж и экипировки. Новейшие модели сезона, профессиональный подбор и быстрая бронь онлайн.">
+  <meta name="keywords" content="прокат сноубордов, аренда лыж, сноуборд прокат, горнолыжное снаряжение, прокат экипировки">
+  
+  <!-- Google Fonts: Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Glows -->
+  <div class="bg-glow" style="top: 10%; left: -100px;"></div>
+  <div class="bg-glow" style="top: 40%; right: -100px; background: radial-gradient(circle, rgba(112, 0, 255, 0.12) 0%, transparent 70%);"></div>
+  <div class="bg-glow" style="top: 80%; left: 10%;"></div>
+
+  <!-- Header Navigation -->
+  <header class="glass-card">
+    <a href="#" class="logo">
+      <!-- Custom Inline SVG Ice/Snow Icon -->
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="2" y1="12" x2="22" y2="12"></line>
+        <line x1="12" y1="2" x2="12" y2="22"></line>
+        <path d="m20 16-4-4 4-4"></path>
+        <path d="m4 8 4 4-4 4"></path>
+        <path d="m16 4-4 4-4-4"></path>
+        <path d="m8 20 4-4 4 4"></path>
+      </svg>
+      RIDE<span>SNOW</span>
+    </a>
+    
+    <div class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    
+    <nav>
+      <ul>
+        <li><a href="#" class="active">Главная</a></li>
+        <li><a href="#features">Преимущества</a></li>
+        <li><a href="#catalog">Снаряжение</a></li>
+        <li><a href="#booking">Бронирование</a></li>
+      </ul>
+    </nav>
+    
+    <a href="#booking" class="nav-btn">Забронировать</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <canvas id="snow-canvas"></canvas>
+    <div class="hero-content">
+      <div class="badge">Сезон 2026 / 2027 открыт</div>
+      <h1 class="hero-title">Твоя идеальная линия на <span>любом склоне</span></h1>
+      <p class="hero-desc">Премиальный прокат профессионального горнолыжного снаряжения. Забудь о тяжелом багаже — бери лучшее прямо у горы.</p>
+      <div class="btn-group">
+        <a href="#catalog" class="btn-primary">Выбрать снаряжение</a>
+        <a href="#booking" class="btn-secondary">Быстрая бронь</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features / Benefits Section -->
+  <section id="features" class="section">
+    <div class="section-header">
+      <h2 class="section-title">Почему выбирают <span>нас</span></h2>
+      <p class="section-subtitle">Мы вывели сервис проката на совершенно новый уровень комфорта и качества.</p>
+    </div>
+    
+    <div class="features-grid">
+      <!-- Benefit 1 -->
+      <div class="feature-card glass-card">
+        <div class="feature-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="6 2 18 2 18 6 6 6 6 2"></polygon>
+            <rect x="3" y="6" width="18" height="16" rx="2"></rect>
+            <line x1="10" y1="12" x2="14" y2="12"></line>
+          </svg>
+        </div>
+        <h3>Топовые бренды</h3>
+        <p>Только новое снаряжение от Burton, Salomon, Head и Atomic. Проходит полное обслуживание после каждого катания.</p>
+      </div>
+      
+      <!-- Benefit 2 -->
+      <div class="feature-card glass-card">
+        <div class="feature-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+        </div>
+        <h3>Идеальный фиттинг</h3>
+        <p>Наши сертифицированные мастера индивидуально подберут жесткость доски/лыж и идеально настроят крепления под твой вес и стиль катания.</p>
+      </div>
+      
+      <!-- Benefit 3 -->
+      <div class="feature-card glass-card">
+        <div class="feature-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+        </div>
+        <h3>Гибкое бронирование</h3>
+        <p>Меняй даты или отменяй бронь бесплатно за 24 часа. Снаряжение будет полностью подготовлено и настроено к твоему приезду.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section id="catalog" class="section">
+    <div class="section-header">
+      <h2 class="section-title">Каталог <span>снаряжения</span></h2>
+      <p class="section-subtitle">Выбирай профессиональные комплекты для идеального пухляка или скоростных трасс.</p>
+    </div>
+    
+    <div class="catalog-grid">
+      <!-- Item 1: Snowboard -->
+      <div class="catalog-card glass-card">
+        <div class="card-img-container">
+          <img src="images/snowboard.png" alt="Сноуборд премиум" class="card-img">
+          <span class="card-badge">Pro комплекты</span>
+        </div>
+        <div class="card-content">
+          <div class="card-title">
+            <span>Burton Custom Pack</span>
+            <span class="card-price">1 900 ₽<span style="font-size: 0.8rem; font-weight: normal; color: var(--text-secondary);">/день</span></span>
+          </div>
+          <p class="card-desc">Универсальный сноуборд для фрирайда и трасс с креплениями Burton Malavita и премиальными ботинками с системой BOA.</p>
+          <div class="card-specs">
+            <span class="spec-item">Жесткость: 6/10</span>
+            <span class="spec-item">Прогиб: Camber</span>
+          </div>
+          <a href="#booking" class="card-btn" data-gear="snowboard">Забронировать</a>
+        </div>
+      </div>
+      
+      <!-- Item 2: Skis -->
+      <div class="catalog-card glass-card">
+        <div class="card-img-container">
+          <img src="images/skis.png" alt="Горные лыжи премиум" class="card-img">
+          <span class="card-badge">Спорт комплекты</span>
+        </div>
+        <div class="card-content">
+          <div class="card-title">
+            <span>Salomon S/Max Set</span>
+            <span class="card-price">2 100 ₽<span style="font-size: 0.8rem; font-weight: normal; color: var(--text-secondary);">/день</span></span>
+          </div>
+          <p class="card-desc">Горные карвинговые лыжи экспертного уровня. Отличная стабильность на скорости и быстрое вхождение в поворот.</p>
+          <div class="card-specs">
+            <span class="spec-item">Уровень: Эксперт</span>
+            <span class="spec-item">Радиус: 15м</span>
+          </div>
+          <a href="#booking" class="card-btn" data-gear="skis">Забронировать</a>
+        </div>
+      </div>
+      
+      <!-- Item 3: Accessories -->
+      <div class="catalog-card glass-card">
+        <div class="card-img-container">
+          <img src="images/helmet.png" alt="Шлем и защита" class="card-img">
+          <span class="card-badge">Безопасность</span>
+        </div>
+        <div class="card-content">
+          <div class="card-title">
+            <span>Oakley Safe Pack</span>
+            <span class="card-price">900 ₽<span style="font-size: 0.8rem; font-weight: normal; color: var(--text-secondary);">/день</span></span>
+          </div>
+          <p class="card-desc">Комплект защиты премиум-класса: технологичный шлем Oakley Mod5 с технологией MIPS и маска с линзой Prizm.</p>
+          <div class="card-specs">
+            <span class="spec-item">Линза: Prizm Snow</span>
+            <span class="spec-item">Защита: MIPS Tech</span>
+          </div>
+          <a href="#booking" class="card-btn" data-gear="protection">Забронировать</a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Action Banner (Snowboarder action shot) -->
+    <div class="action-banner">
+      <div class="banner-text">
+        <h2>Планируешь поездку большой компанией?</h2>
+        <p>Получи скидку 15% на аренду от 5 комплектов и бесплатную доставку снаряжения прямо в твой отель.</p>
+      </div>
+      <a href="#booking" class="btn-primary" style="white-space: nowrap;">Получить скидку</a>
+    </div>
+  </section>
+
+  <!-- Interactive Booking Form Section -->
+  <section id="booking" class="section">
+    <div class="booking-section">
+      <div class="booking-info">
+        <h2>Забронируй свой <span>драйв</span></h2>
+        <p>Заполни простую форму бронирования ниже. Наш менеджер свяжется с тобой в течение 10 минут, чтобы уточнить параметры настройки оборудования.</p>
+        
+        <ul class="steps-list">
+          <li class="step-item-info">
+            <div class="step-num">1</div>
+            <div class="step-text">
+              <h4>Выбери снаряжение</h4>
+              <p>Определись с комплектом и укажи свой уровень катания.</p>
+            </div>
+          </li>
+          <li class="step-item-info">
+            <div class="step-num">2</div>
+            <div class="step-text">
+              <h4>Заполни свои контакты</h4>
+              <p>Оставь телефон и выбери удобные даты аренды.</p>
+            </div>
+          </li>
+          <li class="step-item-info">
+            <div class="step-num">3</div>
+            <div class="step-text">
+              <h4>Встретимся на склоне!</h4>
+              <p>Снаряжение будет полностью собрано и готово к старту.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="booking-form-container glass-card">
+        <form id="booking-form">
+          <div class="form-group">
+            <label for="user-name">Как тебя зовут?</label>
+            <input type="text" id="user-name" class="form-control" placeholder="Иван Иванов" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="user-phone">Номер телефона</label>
+            <input type="tel" id="user-phone" class="form-control" placeholder="+7 (999) 999-99-99" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="gear-type">Что будешь арендовать?</label>
+            <select id="gear-type" class="form-control" required>
+              <option value="" disabled selected>Выбери тип комплекта</option>
+              <option value="snowboard">Сноуборд Burton Custom Set</option>
+              <option value="skis">Горные лыжи Salomon S/Max Set</option>
+              <option value="protection">Комплект защиты Oakley Safe Pack</option>
+              <option value="all">Полный набор (Сноуборд/Лыжи + Защита)</option>
+            </select>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date-start">Дата начала</label>
+              <input type="date" id="date-start" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="date-end">Дата окончания</label>
+              <input type="date" id="date-end" class="form-control" required>
+            </div>
+          </div>
+          
+          <button type="submit" class="form-submit-btn">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <a href="#" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="2" y1="12" x2="22" y2="12"></line>
+          <line x1="12" y1="2" x2="12" y2="22"></line>
+          <path d="m20 16-4-4 4-4"></path>
+          <path d="m4 8 4 4-4 4"></path>
+        </svg>
+        RIDE<span>SNOW</span>
+      </a>
+      
+      <ul class="footer-links">
+        <li><a href="#">Главная</a></li>
+        <li><a href="#features">Преимущества</a></li>
+        <li><a href="#catalog">Снаряжение</a></li>
+        <li><a href="#booking">Бронь</a></li>
+      </ul>
+      
+      <div class="social-links">
+        <a href="#" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="#" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="#" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 RIDE SNOW Rental. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- Booking Success Modal -->
+  <div id="success-modal" class="booking-modal">
+    <div class="modal-content glass-card">
+      <div class="modal-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <h3>Заявка принята!</h3>
+      <p>Мы получили твои данные. Наш мастер по подбору снаряжения уже готовит конфигурацию. Жди звонка в течение 10 минут! ❄️</p>
+      <button id="close-modal" class="form-submit-btn" style="max-width: 150px; margin: 0 auto;">Отлично</button>
+    </div>
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
